@@ -1,251 +1,361 @@
 <!doctype html>
 <html lang="uz">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bizning mashina do'konimiz</title>
-    <!-- FontAwesome (Yulduzcha va Plyus belgilari uchun) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Mahalliy CSS -->
-    <link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mening mashina do'konim</title>
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Mahalliy CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    
-    <!-- Navigatsiya paneli -->
-    <header class="navbar">
-        <div class="nav-container">
-            <div class="nav-left">
-                <div class="logo">
-                    <span class="logo-auto">Auto</span><span class="logo-scout">Scout24</span>
-                </div>
-                <a href="#" class="nav-link">Barcha avtomobillar</a>
-            </div>
-            <div class="nav-right">
-                <button class="favorite-btn">
-                    <svg viewBox="0 0 24 24" class="star-icon"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                </button>
-                
-                <!-- Til Tanlash Dropdown -->
-                <div class="lang-dropdown">
-                    <button class="lang-btn" id="langBtn">Ruscha ▾</button>
-                    <div class="dropdown-menu" id="langMenu">
-                        <a href="#" data-lang="O'zbekcha">O'zbekcha</a>
-                        <a href="#" data-lang="Ruscha">Ruscha</a>
-                        <a href="#" data-lang="English">English</a>
-                        <a href="#" data-lang="Deutsch">Deutsch</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
+<body id="top">
+   
+    <!-- Navigatsiya paneli -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="logo">
+                    <span class="logo-auto">Auto</span><span class="logo-scout">Scout24</span>
+                </div>
+                <a href="#" class="nav-link">Barcha avtomobillar</a>
+            </div>
+            <div class="nav-right">
+                <button class="favorite-btn" title="Saralanganlar">
+                    <svg viewBox="0 0 24 24" class="star-icon"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                </button>
+               
+                <!-- Til Tanlash Dropdown -->
+                <div class="lang-dropdown">
+                    <button class="lang-btn" id="langBtn">Ruscha ▾</button>
+                    <div class="dropdown-menu" id="langMenu">
+                        <a href="#" data-lang="O'zbekcha">O'zbekcha</a>
+                        <a href="#" data-lang="Ruscha">Ruscha</a>
+                        <a href="#" data-lang="English">English</a>
+                        <a href="#" data-lang="Deutsch">Deutsch</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
 
-    <!-- Hero Bo'limi -->
-    <section class="hero-section">
-        <div class="hero-content">
-            <h1 class="hero-title">Yevropaning eng yirik<br>avtomobil bozori</h1>
-        </div>
-    </section>
+    <!-- Hero Bo'limi -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">Yevropaning eng yirik<br>avtomobil bozori</h1>
+        </div>
+    </section>
 
-    <!-- Qidiruv paneli -->
-    <main class="main-content">
-        <div class="search-container">
-            <div class="tabs">
-                <button class="tab-btn active">Автомобили</button>
-                <button class="tab-btn">Мотоциклы</button>
-                <button class="tab-btn">Кемперы</button>
-                <button class="tab-btn">Грузовики</button>
-                <button class="tab-btn">Прицепы</button>
-            </div>
+    <!-- Qidiruv paneli -->
+    <main class="main-content">
+        <div class="search-container">
+            <div class="tabs">
+                <button class="tab-btn active">Автомобили</button>
+                <button class="tab-btn">Мотоциклы</button>
+                <button class="tab-btn">Кемперы</button>
+                <button class="tab-btn">Грузовики</button>
+                <button class="tab-btn">Прицепы</button>
+            </div>
 
-            <div class="search-bar">
-                <div class="input-group select-group">
-                    <span class="flag-icon">🇪🇺</span>
-                    <select><option>Европа</option></select>
-                </div>
-                <div class="input-group">
-                    <select><option>Марка и модель</option></select>
-                </div>
-                <div class="input-group">
-                    <input type="text" placeholder="Город / почтовый индекс">
-                </div>
-                <button class="search-btn">2 163 437 результатов</button>
-            </div>
+            <div class="search-bar">
+                <div class="input-group select-group">
+                    <span class="flag-icon">🇪🇺</span>
+                    <select><option>Европа</option></select>
+                </div>
+                <div class="input-group">
+                    <select><option>Марка и модель</option></select>
+                </div>
+                <div class="input-group">
+                    <input type="text" placeholder="Город / почтовый индекс">
+                </div>
+                <button class="search-btn">2 163 437 результатов</button>
+            </div>
 
-            <div class="extra-links">
-                <a href="#" class="advanced-search">Qo'shimcha qidiruv imkoniyatlari</a>
-            </div>
+            <div class="extra-links">
+                <a href="#" class="advanced-search">Qo'shimcha qidiruv imkoniyatlari</a>
+            </div>
 
-            <p class="section-title">Поиск подержанных и новых автомобилей</p>
+            <p class="section-title">Поиск подержанных и новых автомобилей</p>
+            <div class="carousel-container">
+                <div class="car-types-wrapper">
+                    <div class="car-types" id="carTrack">
+                        <div class="car-item"><p>Компактный автомобиль</p></div>
+                        <div class="car-item"><p>Внедорожник & Пикап</p></div>
+                        <div class="car-item"><p>Легкий коммерческий</p></div>
+                        <div class="car-item"><p>Кабриолет</p></div>
+                        <div class="car-item"><p>Минивэн</p></div>
+                        <div class="car-item"><p>Седан</p></div>
+                        <div class="car-item"><p>Универсал</p></div>
+                        <div class="car-item"><p>Купе</p></div>
+                    </div>
+                </div>
+                <button class="carousel-arrow" id="nextBtn">❯</button>
+            </div>
+        </div>
+    </main>
 
-            <div class="carousel-container">
-                <div class="car-types-wrapper">
-                    <div class="car-types" id="carTrack">
-                        <div class="car-item"><p>Компактный автомобиль</p></div>
-                        <div class="car-item"><p>Внедорожник & Пикап</p></div>
-                        <div class="car-item"><p>Легкий коммерческий</p></div>
-                        <div class="car-item"><p>Кабриолет</p></div>
-                        <div class="car-item"><p>Минивэн</p></div>
-                        <div class="car-item"><p>Седан</p></div>
-                        <div class="car-item"><p>Универсал</p></div>
-                        <div class="car-item"><p>Купе</p></div>
-                    </div>
-                </div>
-                <button class="carousel-arrow" id="nextBtn">❯</button>
-            </div>
-        </div>
-    </main>
+    <!-- OMMABOP BRENDLAR -->
+    <div class="popular-brands-wrapper">
+        <div class="popular-brands-container">
+            <h2>Popular Brands</h2>
+            <div class="brands-row">
+                <div class="brand-item" onclick="openBrandModal('Mercedes-Benz', 'https://images.unsplash.com/photo-1618843479313-40f8afb456d8?w=600', 'Mercedes-Benz — premium qulaylik hamda nemis sifatining timsolidir. Ushbu brend avtomobillari xavfsizlik va innovatsiya bo\'yicha dunyoda yetakchilik qiladi.', '45 000 € dan')">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Mercedes-Logo.svg" alt="Mercedes">
+                    <span>Mercedes</span>
+                </div>
+                <div class="brand-item" onclick="openBrandModal('Volkswagen', 'https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=600', 'Volkswagen — ishonchli va arzon texnik xizmat ko\'rsatish bilan mashhur bo\'lgan xalq brendi. Kundalik safarlar uchun eng maqbul tanlovlardan biridir.', '25 000 € dan')">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Volkswagen_logo_2019.svg" alt="Volkswagen">
+                    <span>Volkswagen</span>
+                </div>
+                <div class="brand-item" onclick="openBrandModal('BMW', 'https://images.unsplash.com/photo-1555215695-3004980ad54e?w=600', 'BMW — haqiqiy haydash zavqi va yuqori sport dinamikasini taqdim etadi. Zamonaviy dvigatel va ilg\'or boshqaruv tizimiga ega.', '42 000 € dan')">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/BMW.svg" alt="BMW">
+                    <span>BMW</span>
+                </div>
+                <div class="brand-item" onclick="openBrandModal('Audi', 'https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=600', 'Audi — Quattro to\'liq uzatma tizimi va zamonaviy LED dizayni bilan ajralib turadi. Qulaylik va texnologiya uyg\'unligi.', '38 000 € dan')">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Audi-Logo_2016.svg" alt="Audi">
+                    <span>Audi</span>
+                </div>
+                <div class="brand-item" onclick="openBrandModal('Ford', 'https://images.unsplash.com/photo-1551830820-330a71b99659?w=600', 'Ford — chidamli krossoverlar va baquvvat pikaplar ishlab chiqaruvchi Amerika brendi. Har qanday yo\'l sharoitida ishonchli hamrohingiz.', '28 000 € dan')">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Ford_logo_flat.svg" alt="Ford">
+                    <span>Ford</span>
+                </div>
+            </div>
+        </div>
+    </div>
 
-    <!-- Ommabop brendlar -->
-    <div class="popular-brands-wrapper">
-        <div class="popular-brands-container">
-            <h2>Popular Brands</h2>
-            <div class="brands-row">
-                <div class="brand-item" onclick="openBrandModal('Mercedes-Benz', 'https://images.unsplash.com/photo-1618843479313-40f8afb456d8?w=500', 'Mercedes-Benz — qulaylik va yuqori sifat timsoli.', '45 000 €')">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Mercedes-Logo.svg" alt="Mercedes">
-                    <span>Mercedes</span>
-                </div>
-                <div class="brand-item" onclick="openBrandModal('Volkswagen', 'https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=500', 'Volkswagen — ishonchli nemis texnologiyasi.', '25 000 €')">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Volkswagen_logo_2019.svg" alt="Volkswagen">
-                    <span>Volkswagen</span>
-                </div>
-                <div class="brand-item" onclick="openBrandModal('BMW', 'https://images.unsplash.com/photo-1555215695-3004980ad54e?w=500', 'BMW — haqiqiy haydash zavqini beruvchi avtomobil.', '42 000 €')">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/BMW.svg" alt="BMW">
-                    <span>BMW</span>
-                </div>
-                <div class="brand-item" onclick="openBrandModal('Audi', 'https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=500', 'Audi — zamonaviy va innovatsion dizayn.', '38 000 €')">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Audi-Logo_2016.svg" alt="Audi">
-                    <span>Audi</span>
-                </div>
-                <div class="brand-item" onclick="openBrandModal('Ford', 'https://images.unsplash.com/photo-1551830820-330a71b99659?w=500', 'Ford — hammabop va baquvvat mashinalar.', '28 000 €')">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Ford_logo_flat.svg" alt="Ford">
-                    <span>Ford</span>
-                </div>
-            </div>
-        </div>
-    </div>
+    <!-- BRENDLAR UCHUN MODAL OYNA -->
+    <div class="brand-modal-overlay" id="brandModal">
+        <div class="brand-modal-box">
+            <button class="modal-close-icon" onclick="closeBrandModal()">&times;</button>
+            <img id="bModalImg" src="" alt="Brend avtomobili">
+            <h3 id="bModalTitle">Brend Nomi</h3>
+            <p id="bModalDesc">Brend haqida qisqacha ma'lumot shu yerda ko'rinadi.</p>
+            <div class="price-tag" id="bModalPrice">0 €</div>
+            <div class="modal-actions">
+                <button class="btn-action" onclick="alert('Ushbu brend avtomobillari sahifasiga o\'tilmoqda...')">Batafsil ko'rish</button>
+                <button class="btn-cancel" onclick="closeBrandModal()">Yopish</button>
+            </div>
+        </div>
+    </div>
+                   
+    <!-- KARTOCHKALAR BO'LIMI -->
+    <div class="container my-5">
+        <h2 class="mb-4">Tavsiya etilgan modellar</h2>
+       
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            <!-- 1-Kartochka -->
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=500" class="card-img-top" alt="Chevrolet Corvette" style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Chevrolet Corvette Stingray</h5>
+                        <h6 class="text-primary fw-bold">78 000 $</h6>
+                        <p class="card-text">Ajoyib ko'rinish, markaziy dvigatel joylashuvi va unutilmas poyga dinamikasini taqdim etuvchi superkar.</p>
+                        <a href="#top" onclick="openDetailsModal(event, 'Chevrolet Corvette Stingray', 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=500', '78 000 $', 'Ajoyib ko\'rinish va poyga dinamikasiga ega superkar.')" class="btn btn-primary mt-auto">Batafsil</a>
+                    </div>
+                    <div class="card-footer text-muted">
+                        <small>Yangilandi: 15 daqiqa oldin</small>
+                    </div>
+                </div>
+            </div>
+           
+            <!-- 2-Kartochka -->
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=500" class="card-img-top" alt="Hyundai Ioniq 5" style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Hyundai Ioniq 5</h5>
+                        <h6 class="text-primary fw-bold">52 000 $</h6>
+                        <p class="card-text">Futuristik dizayn va ultrafast quvvatlash tizimiga ega zamonaviy elektr krossover.</p>
+                        <a href="#top" onclick="openDetailsModal(event, 'Hyundai Ioniq 5', 'https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=500', '52 000 $', 'Futuristik dizayn va ultrafast quvvatlash tizimiga ega elektrokar.')" class="btn btn-primary mt-auto">Batafsil</a>
+                    </div>
+                    <div class="card-footer text-muted">
+                        <small>Yangilandi: 40 daqiqa oldin</small>
+                    </div>
+                </div>
+            </div>
 
-    <!-- Modal Oyna -->
-    <div class="brand-modal-overlay" id="brandModal" onclick="closeBrandModal(event)">
-        <div class="brand-modal-box">
-            <img id="bModalImg" src="" alt="">
-            <h3 id="bModalTitle"></h3>
-            <p id="bModalDesc"></p>
-            <div class="price-tag" id="bModalPrice"></div>
-            <button onclick="document.getElementById('brandModal').style.display='none'">Yopish</button>
-        </div>
-    </d
-                    
-    <!-- Kartochkalar Bo'limi -->
-<div class="container my-5">
-    <h2 class="mb-4">Tavsiya etilgan modellar</h2>
-    
-    <!-- Barcha 6 ta kartochka bitta shu row divi ichida bo'lishi SHART -->
-    <div class="row row-cols-1 row-cols-md-3 g-4">
-        
-        <!-- 1-Kartochka -->
-        <div class="col">
-            <div class="card h-100 shadow-sm">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4kYmOuq0a0a5cHk9j3SsAVtv990TJcOY4l5_r58MmuQ&s=10" class="card-img-top" alt="Audi A3" style="height: 200px; object-fit: cover;">
-                <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Audi A3</h5>
-                    <h6 class="text-primary fw-bold">45 000 $</h6>
-                    <p class="card-text">Ushbu model shahar ichida yurish uchun juda qulay va tejamkor. Zamonaviy interyer hamda ilg'or xavfsizlik tizimiga ega.</p>
-                    <a href="#" class="btn btn-primary mt-auto">Batafsil</a>
-                </div>
-                <div class="card-footer text-muted">
-                    <small>Yangilandi: 3 daqiqa oldin</small>
-                </div>
-            </div>
-        </div>
-        
-        <!-- 2-Kartochka -->
-        <div class="col">
-            <div class="card h-100 shadow-sm">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7ty3ffE4hTcOjtJkFmKRb9-fG2qUZdJ5ao72MUoETcg&s=10" class="card-img-top" alt="BMW M4" style="height: 200px; object-fit: cover;">
-                <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">BMW M4 Competition</h5>
-                    <h6 class="text-primary fw-bold">85 000 $</h6>
-                    <p class="card-text">Sport uslubidagi ushbu avtomobil yuqori tezlik va unutilmas haydash hissiyotlarini taqdim etadi. Kuchli dvigatel va aerodinamik dizayn.</p>
-                    <a href="#" class="btn btn-primary mt-auto">Batafsil</a>
-                </div>
-                <div class="card-footer text-muted">
-                    <small>Yangilandi: 10 daqiqa oldin</small>
-                </div>
-            </div>
-        </div>
+            <!-- 3-Kartochka -->
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500" class="card-img-top" alt="Porsche Taycan" style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Porsche Taycan Turbo S</h5>
+                        <h6 class="text-primary fw-bold">185 000 $</h6>
+                        <p class="card-text">Porsche brendining haqiqiy sport xarakterini o'zida mujassam etgan premium darajadagi elektr sedan.</p>
+                        <a href="#top" onclick="openDetailsModal(event, 'Porsche Taycan Turbo S', 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500', '185 000 $', 'Premium darajadagi sport uslubidagi elektr sedan.')" class="btn btn-primary mt-auto">Batafsil</a>
+                    </div>
+                    <div class="card-footer text-muted">
+                        <small>Yangilandi: 2 soat oldin</small>
+                    </div>
+                </div>
+            </div>
 
-        <!-- 3-Kartochka -->
-        <div class="col">
-            <div class="card h-100 shadow-sm">
-                <img src="https://i.3dmodels.org/uploads/Bugatti/024_Bugatti_Chiron_Super_Sport_L-Ultime_2024/Bugatti_Chiron_Super_Sport_L-Ultime_2024_1000_0001.jpg" class="card-img-top" alt="Bugatti Chiron" style="height: 200px; object-fit: cover;">
-                <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Bugatti Chiron Super Sport</h5>
-                    <h6 class="text-primary fw-bold">3 500 000 $</h6>
-                    <p class="card-text">Eksklyuziv giperkar chegarlanmagan quvvat va yuqori muhandislik cho'qqisini o'zida mukammal jamlagan. Unikal uslub va dabdaba.</p>
-                    <a href="#" class="btn btn-primary mt-auto">Batafsil</a>
-                </div>
-                <div class="card-footer text-muted">
-                    <small>Yangilandi: Bugun</small>
-                </div>
-            </div>
-        </div>
+            <!-- 4-Kartochka -->
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=500" class="card-img-top" alt="Range Rover Sport" style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Range Rover Sport</h5>
+                        <h6 class="text-primary fw-bold">105 000 $</h6>
+                        <p class="card-text">Har qanday yo'lsizlik sharoitida maksimal qulaylik va yuqori premium darajadagi interyer.</p>
+                        <a href="#top" onclick="openDetailsModal(event, 'Range Rover Sport', 'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=500', '105 000 $', 'Har qanday yo\'lsizlik sharoitida maksimal qulaylik va dabdaba.')" class="btn btn-primary mt-auto">Batafsil</a>
+                    </div>
+                    <div class="card-footer text-muted">
+                        <small>Yangilandi: 3 soat oldin</small>
+                    </div>
+                </div>
+            </div>
 
-        <!-- 4-Kartochka (YANGI) -->
-        <div class="col">
-            <div class="card h-100 shadow-sm">
-                <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=500" class="card-img-top" alt="Porsche 911 GT3" style="height: 200px; object-fit: cover;">
-                <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Porsche 911 GT3</h5>
-                    <h6 class="text-primary fw-bold">195 000 $</h6>
-                    <p class="card-text">Poyga yo'laklari va shahar yo'llari uchun ideal tanlov. Mukammal boshqaruv va afsonaviy sport dizayni.</p>
-                    <a href="#" class="btn btn-primary mt-auto">Batafsil</a>
-                </div>
-                <div class="card-footer text-muted">
-                    <small>Yangilandi: 1 soat oldin</small>
-                </div>
-            </div>
-        </div>
+            <!-- 5-Kartochka -->
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1590362891991-f776e747a588?w=500" class="card-img-top" alt="BMW X5" style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">BMW X5 xDrive40i</h5>
+                        <h6 class="text-primary fw-bold">75 000 $</h6>
+                        <p class="card-text">Oila va uzoq safarlar uchun ideal tanlov bo'lgan kuchli, sig'imli va texnologik krossover.</p>
+                        <a href="#top" onclick="openDetailsModal(event, 'BMW X5 xDrive40i', 'https://images.unsplash.com/photo-1590362891991-f776e747a588?w=500', '75 000 $', 'Oila va uzoq safarlar uchun ideal tanlov bo\'lgan krossover.')" class="btn btn-primary mt-auto">Batafsil</a>
+                    </div>
+                    <div class="card-footer text-muted">
+                        <small>Yangilandi: Bugun</small>
+                    </div>
+                </div>
+            </div>
 
-        <!-- 5-Kartochka (YANGI) -->
-        <div class="col">
-            <div class="card h-100 shadow-sm">
-                <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?w=500" class="card-img-top" alt="Mercedes-AMG GT" style="height: 200px; object-fit: cover;">
-                <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Mercedes-AMG GT</h5>
-                    <h6 class="text-primary fw-bold">160 000 $</h6>
-                    <p class="card-text">Yuqori qulaylik va dabdabali interyerning tajovuzkor sport kuchi bilan uyg'unlashgan noyob modeli.</p>
-                    <a href="#" class="btn btn-primary mt-auto">Batafsil</a>
-                </div>
-                <div class="card-footer text-muted">
-                    <small>Yangilandi: 2 soat oldin</small>
-                </div>
-            </div>
-        </div>
+            <!-- 6-Kartochka -->
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=500" class="card-img-top" alt="Toyota Supra" style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Toyota GR Supra</h5>
+                        <h6 class="text-primary fw-bold">56 000 $</h6>
+                        <p class="card-text">Afsonaviy sport kupe — ajoyib boshqaruv va tezlanishni qadrlovchilar uchun maxsus yaratilgan.</p>
+                        <a href="#top" onclick="openDetailsModal(event, 'Toyota GR Supra', 'https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=500', '56 000 $', 'Afsonaviy sport kupe — ajoyib boshqaruv va tezlanish.')" class="btn btn-primary mt-auto">Batafsil</a>
+                    </div>
+                    <div class="card-footer text-muted">
+                        <small>Yangilandi: Kecha</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-        <!-- 6-Kartochka (YANGI) -->
-        <div class="col">
-            <div class="card h-100 shadow-sm">
-                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500" class="card-img-top" alt="Tesla Model S Plaid" style="height: 200px; object-fit: cover;">
-                <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Tesla Model S Plaid</h5>
-                    <h6 class="text-primary fw-bold">110 000 $</h6>
-                    <p class="card-text">Inqilobiy tezlanishga ega to'liq elektrik sedan. Zamonaviy avtopilot va eng so'nggi texnologiyalar yig'indisi.</p>
-                    <a href="#" class="btn btn-primary mt-auto">Batafsil</a>
-                </div>
-                <div class="card-footer text-muted">
-                    <small>Yangilandi: Kecha</small>
-                </div>
-            </div>
-        </div>
+    <div class="d-flex justify-content-center my-4">
+        <button class="card-button btn btn-primary">➕ Ko'proq mashinalar</button>
+    </div>
 
-    </div> <!-- .row tugashi -->
-</div>
-        
+    <!-- MAHALLIY MODELLAR -->
+    <div class="container my-5">
+        <h2 class="mb-4">Mahalliy avtomobillar</h2>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0XqvHYuQJYK2X1FQgMCxLCb9ZUoNeq72jGTB4Vi25Bg&s=10" class="card-img-top" alt="Damas" style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Damas</h5>
+                        <h6 class="text-primary fw-bold">120 000 000 so'm</h6>
+                        <p class="card-text">Kichik biznes va yuk tashish uchun juda qulay hamda tejamkor avtomobil.</p>
+                        <a href="#top" onclick="openDetailsModal(event, 'Damas', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0XqvHYuQJYK2X1FQgMCxLCb9ZUoNeq72jGTB4Vi25Bg&s=10', '120 000 000 so\'m', 'Kichik biznes uchun qulay va tejamkor avtomobil.')" class="btn btn-primary mt-auto">Batafsil</a>
+                    </div>
+                    <div class="card-footer text-muted">
+                        <small>Yangilandi: 15 daqiqa oldin</small>
+                    </div>
+                </div>
+            </div>
+           
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://driversvillage.uz/storage/dv/car_color/35/pDECs9XmB0VbnYvMY1o8UmQwjivuWwMnT36ZOfw2.png" class="card-img-top" alt="Malibu" style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Malibu</h5>
+                        <h6 class="text-primary fw-bold">340 000 000 so'm</h6>
+                        <p class="card-text">Shahar ichida qulay harakatlanish va hamyonbop servis taqdim etuvchi mashhur sedan.</p>
+                        <a href="#top" onclick="openDetailsModal(event, 'Malibu', 'https://driversvillage.uz/storage/dv/car_color/35/pDECs9XmB0VbnYvMY1o8UmQwjivuWwMnT36ZOfw2.png', '340 000 000 so\'m', 'Shahar ichida qulay harakatlanish uchun mashhur sedan.')" class="btn btn-primary mt-auto">Batafsil</a>
+                    </div>
+                    <div class="card-footer text-muted">
+                        <small>Yangilandi: 40 daqiqa oldin</small>
+                    </div>
+                </div>
+            </div>
 
-    <!-- Bootstrap va JS ulash -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="script.js"></script>
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy2oFnE5Df5SBmZWFawMON2DKDC3IF9NKEJ3xBJknmBQ&s=10" class="card-img-top" alt="Cobalt" style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Cobalt</h5>
+                        <h6 class="text-primary fw-bold">140 000 000 so'm</h6>
+                        <p class="card-text">Keng salon va hamyonbop ekspluatatsiya xarajatlariga ega eng ko'p sotiladigan oilaviy sedan.</p>
+                        <a href="#top" onclick="openDetailsModal(event, 'Cobalt', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy2oFnE5Df5SBmZWFawMON2DKDC3IF9NKEJ3xBJknmBQ&s=10', '140 000 000 so\'m', 'Keng salon va hamyonbop ekspluatatsiyaga ega oilaviy sedan.')" class="btn btn-primary mt-auto">Batafsil</a>
+                    </div>
+                    <div class="card-footer text-muted">
+                        <small>Yangilandi: 2 soat oldin</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+     <div class="container my-5">
+       
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAPPaTmZLQrGzUIM-GmiCzReuSw3yCZkC2sMqi_QuRyw&s=10" class="card-img-top" alt="Damas" style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">BVD</h5>
+                        <h6 class="text-primary fw-bold">260 000 000 so'm</h6>
+                        <p class="card-text">Kichik biznes va yuk tashish uchun juda qulay hamda tejamkor avtomobil.</p>
+                        <a href="#top" onclick="openDetailsModal(event, 'Damas', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0XqvHYuQJYK2X1FQgMCxLCb9ZUoNeq72jGTB4Vi25Bg&s=10', '120 000 000 so\'m', 'Kichik biznes uchun qulay va tejamkor avtomobil.')" class="btn btn-primary mt-auto">Batafsil</a>
+                    </div>
+                    <div class="card-footer text-muted">
+                        <small>Yangilandi: 15 daqiqa oldin</small>
+                    </div>
+                </div>
+            </div>
+           
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgyYpdpwHxX2jN0PomIiWgBCYFNrlFHL_YeGhXr5Wl0g&s" class="card-img-top" alt="Malibu" style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Cherry</h5>
+                        <h6 class="text-primary fw-bold">320 000 000 so'm</h6>
+                        <p class="card-text">Shahar ichida qulay harakatlanish va hamyonbop servis taqdim etuvchi mashhur sedan.</p>
+                        <a href="#top" onclick="openDetailsModal(event, 'Malibu', 'https://driversvillage.uz/storage/dv/car_color/35/pDECs9XmB0VbnYvMY1o8UmQwjivuWwMnT36ZOfw2.png', '340 000 000 so\'m', 'Shahar ichida qulay harakatlanish uchun mashhur sedan.')" class="btn btn-primary mt-auto">Batafsil</a>
+                    </div>
+                    <div class="card-footer text-muted">
+                        <small>Yangilandi: 40 daqiqa oldin</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4oUI0UAMonNoEtBgSghYf1iTbzQTkv4_62R_dwsJ3ww&s=10" class="card-img-top" alt="Cobalt" style="height: 200px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">KIA</h5>
+                        <h6 class="text-primary fw-bold">290 000 000 so'm</h6>
+                        <p class="card-text">Keng salon va hamyonbop ekspluatatsiya xarajatlariga ega eng ko'p sotiladigan oilaviy sedan.</p>
+                        <a href="#top" onclick="openDetailsModal(event, 'Cobalt', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy2oFnE5Df5SBmZWFawMON2DKDC3IF9NKEJ3xBJknmBQ&s=10', '140 000 000 so\'m', 'Keng salon va hamyonbop ekspluatatsiyaga ega oilaviy sedan.')" class="btn btn-primary mt-auto">Batafsil</a>
+                    </div>
+                    <div class="card-footer text-muted">
+                        <small>Yangilandi: 2 soat oldin</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="d-flex justify-content-center my-4">
+        <button class="card-button btn btn-primary">➕ Ko'proq mashinalar</button>
+    </div>
+
+   
+    <!-- Bootstrap JS & Mahalliy JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

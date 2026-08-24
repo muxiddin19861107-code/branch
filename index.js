@@ -1,7 +1,7 @@
 // 1. Til tanlash Dropdown menyu logikasi
 const langBtn = document.getElementById('langBtn');
 const langMenu = document.getElementById('langMenu');
-const langOptions = langMenu.querySelectorAll('a');
+const langOptions = langMenu ? langMenu.querySelectorAll('a') : [];
 
 if (langBtn && langMenu) {
     langBtn.addEventListener('click', (e) => {
@@ -13,7 +13,7 @@ if (langBtn && langMenu) {
         option.addEventListener('click', (e) => {
             e.preventDefault();
             const selectedLang = option.getAttribute('data-lang');
-            langBtn.innerHTML = `${selectedLang} ▾`;
+            langBtn.innerHTML = ${selectedLang} ▾;
             langMenu.classList.remove('show');
         });
     });
@@ -34,7 +34,7 @@ tabButtons.forEach(button => {
     });
 });
 
-// 3. Strelka bosilganda karusel surilish logikasi
+// 3. Karusel surilish logikasi
 const nextBtn = document.getElementById('nextBtn');
 const carTrack = document.getElementById('carTrack');
 let isMoved = false;
@@ -53,21 +53,37 @@ if (nextBtn && carTrack) {
     });
 }
 
-// 4. Brend Modal oyna funksiyalari
-function openBrandModal(title, img, desc, price) {
-    document.getElementById('bModalTitle').innerText = title;
-    document.getElementById('bModalImg').src = img;
-    document.getElementById('bModalDesc').innerText = desc;
-    document.getElementById('bModalPrice').innerText = price;
-    document.getElementById('brandModal').style.display = 'flex';
-}
-
-function closeBrandModal(e) {
-    if (e.target.classList.contains('brand-modal-overlay')) {
-        document.getElementById('brandModal').style.display = 'none';
+// 4. BRENDLAR VA MODELLAR UCHUN MODAL OYNA LOGIKASI
+function openBrandModal(title, imgUrl, description, price) {
+    const modal = document.getElementById('brandModal');
+    if (modal) {
+        document.getElementById('bModalTitle').innerText = title;
+        document.getElementById('bModalImg').src = imgUrl;
+        document.getElementById('bModalDesc').innerText = description;
+        document.getElementById('bModalPrice').innerText = price;
+        modal.style.display = 'flex';
     }
 }
-// Kartochkalardagi "Batafsil" tugmasi uchun funksiya
-function openDetailsModal(title, price, description) {
-    alert(`Model: ${title}\nNarxi: ${price}\nMa'lumot: ${description}`);
+
+function closeBrandModal() {
+    const modal = document.getElementById('brandModal');
+    if (modal) {
+        modal.style.display = 'none';
+    }
+}
+
+// 5. BATAFSIL TUGMASI UCHUN FUNCTION
+function openDetailsModal(event, title, imgUrl, price, description) {
+    event.preventDefault();
+    openBrandModal(title, imgUrl, description, price);
+}
+
+// Modalni ekrandagi bo'sh joyga bosib yopish
+const brandModal = document.getElementById('brandModal');
+if (brandModal) {
+    brandModal.addEventListener('click', (e) => {
+        if (e.target === brandModal) {
+            closeBrandModal();
+        }
+    });
 }

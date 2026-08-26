@@ -13,7 +13,8 @@ if (langBtn && langMenu) {
         option.addEventListener('click', (e) => {
             e.preventDefault();
             const selectedLang = option.getAttribute('data-lang');
-            langBtn.innerHTML = ${selectedLang} ▾;
+            // Backtick (`) qo'shildi:
+            langBtn.innerHTML = `${selectedLang} ▾`;
             langMenu.classList.remove('show');
         });
     });
@@ -57,10 +58,16 @@ if (nextBtn && carTrack) {
 function openBrandModal(title, imgUrl, description, price) {
     const modal = document.getElementById('brandModal');
     if (modal) {
-        document.getElementById('bModalTitle').innerText = title;
-        document.getElementById('bModalImg').src = imgUrl;
-        document.getElementById('bModalDesc').innerText = description;
-        document.getElementById('bModalPrice').innerText = price;
+        const titleEl = document.getElementById('bModalTitle');
+        const imgEl = document.getElementById('bModalImg');
+        const descEl = document.getElementById('bModalDesc');
+        const priceEl = document.getElementById('bModalPrice');
+
+        if (titleEl) titleEl.innerText = title;
+        if (imgEl) imgEl.src = imgUrl;
+        if (descEl) descEl.innerText = description;
+        if (priceEl) priceEl.innerText = price;
+
         modal.style.display = 'flex';
     }
 }
@@ -78,11 +85,17 @@ function openDetailsModal(event, title, imgUrl, price, description) {
     openBrandModal(title, imgUrl, description, price);
 }
 
-// Modalni ekrandagi bo'sh joyga bosib yopish
+// Modalni ekrandagi bo'sh joyga yoki Escape tugmasiga bosib yopish
 const brandModal = document.getElementById('brandModal');
 if (brandModal) {
     brandModal.addEventListener('click', (e) => {
         if (e.target === brandModal) {
+            closeBrandModal();
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && brandModal.style.display === 'flex') {
             closeBrandModal();
         }
     });

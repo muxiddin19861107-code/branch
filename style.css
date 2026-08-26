@@ -79,7 +79,7 @@ body {
 }
 
 .nav-link:hover {
-  
+    opacity: 0.85;
     transform: scale(1.05);
 }
 
@@ -226,7 +226,7 @@ body {
 
 .tab-btn:hover {
     transform: scale(1.05);
-} 
+}
 
 .tab-btn::after {
     content: '';
@@ -380,7 +380,8 @@ body {
 .carousel-arrow {
     position: absolute;
     right: -10px; 
-    top: 30%;
+    top: 50%;
+    transform: translateY(-50%);
     background: #4b5563;
     border: none;
     color: #ffffff;
@@ -399,7 +400,7 @@ body {
 
 .carousel-arrow:hover {
     background-color: #111827;
-    transform: scale(1.15);
+    transform: translateY(-50%) scale(1.15);
 }
 
 /* --- OMMABOP BRENDLAR BO'LIMI --- */
@@ -552,7 +553,7 @@ body {
 .brand-modal-box .price-tag {
     font-size: 18px;
     font-weight: 700;
-    color: #0056b3;
+    color: #0c76e7;
     margin-bottom: 20px;
 }
 
@@ -662,6 +663,9 @@ body {
         justify-content: center;
         gap: 20px;
     }
+    .brand-item {
+        flex: 1 1 20%;
+    }
 }
 
 @media (max-width: 600px) {
@@ -670,5 +674,13 @@ body {
     }
     .hero-title {
         font-size: 32px;
+    }
+    .search-container {
+        top: -60px;
+        margin-bottom: -40px;
+        padding: 20px;
+    }
+    .brand-item {
+        flex: 1 1 40%;
     }
 }
